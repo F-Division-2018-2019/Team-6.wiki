@@ -13,8 +13,9 @@ Existing solutions:-
 
      ![](https://upload.wikimedia.org/wikipedia/commons/f/f7/Spherical_Robot.jpg)
 
-        preferred links:- *http://www.allonrobots.com/spherical-robots.html
-                                          * https://www.youtube.com/watch?v=LmvUkbdXNbM
+       preferred links:-*http://www.robotpark.com/academy/all-types-of-robots/stationary-robots/spherical-robots/
+                        *https://www.youtube.com/watch?v=LmvUkbdXNbM
+
 2.	Cylindrical robot :- Cylindrical robots are robots whose axes from a cylindrical system. The motion of the main arm is up and down. The robot can perform this motion by extending a cylinder that’s built into the arm. In most cylindrical robots, the up-and-down motion is provided by a pneumatic cylinder, and the rotation is generally provided by a motor and gears.
 ![](http://robot.etf.rs/wp-content/uploads/2010/12/virtual-lab-cylindrical-configuration-robot.gif)
 

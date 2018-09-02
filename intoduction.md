@@ -1,7 +1,7 @@
                                           Pick and place robot
 
 A pick and place robot is the one which is used to pick up an object and place it in the desired location. It can be a cylindrical robot providing movement in horizontal, vertical and rotational axes, a spherical robot providing two rotational and one linear movement, an articulate robot.
-http://forum.robotsinarchitecture.org/extradata/pickandplace.jpg
+http://forum.robotsinarchitecture.org/extradata/pickandplace.jpghttp://forum.robotsinarchitecture.org/extradata/pickandplace.jpg![](http://forum.robotsinarchitecture.org/extradata/pickandplace.jpg)
 
 Existing solutions:-
 •	Spherical robot 

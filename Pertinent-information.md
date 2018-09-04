@@ -127,14 +127,14 @@ it is a driver modulus for motors that allows you to use Arduino to control the 
 
 |sl.no| components or parts used| mechanism| links|
 |-----|----------------|----------|------|
-|1.|Ir sensor|it is used to detect obstacles or objects around it|https://www.elprocus.com/infrared-ir-sensor-circuit-and-working/|
-|2|stepper motor|it is used to rotation of robot|https://learn.adafruit.com/all-about-stepper-motors/what-is-a-stepper-motor|
-|3|bread board|used for prototyping|https://en.wikipedia.org/wiki/Breadboard|
-|4|pneumatic gripper|used for holding items|http://www.agi-automation.com/product-category/pneumatic-grippers/|
-|5|Actuators| It actually actuates the robot|https://www.emerson.com/en-in/automation/valves-actuators-regulators/actuators|
-|6|ball bearings|it is used to reduce rotational friction|https://en.wikipedia.org/wiki/Ball_bearing|
+|1.|Ir sensor|IR photodiode is sensitive to IR light of same wavelength produced by IR LED.When IR light falls on the photodiode the resistances and these output voltages, change in proportion to the magnitude of IR light received.|https://www.quora.com/How-does-an-IR-sensor-work|
+|2|stepper motor|it uses the theory of operations for magnets to make the motor shaft turn a precise distance when a pulse of electricity is provided|https://www.elprocus.com/stepper-motor-types-advantages-applications/|
+|3|bread board|breadboard consists of holes which are used for placing the component terminals and then these tholes are connected to each other by wires|https://www.elprocus.com/a-brief-on-breadboard-basics-and-connections/\
+|4|pneumatic gripper|pneumatic grippers work using a piston to open and close their fingers/jaws. Air is compressed in the chamber of the piston and, according to the piston size, when it has enough pressure the air will make the piston move.|https://blog.robotiq.com/bid/65604/How-Pneumatic-End-Effectors-Work|
+|5|Actuators|The rotor and stator assemblies. These are commonly known as the primary and secondary windings within the motor. Voltage is applied to the stator assembly – the primary winding – which results in inducing the flow of current to the rotor assembly, or the secondary winding. The interaction of these two creates a magnetic field which results in motion|http://www.tigertek.com/servo-motor-resources/how-actuators-work-in-motion-control.html|
+|6|ball bearings|There are two main loads for bearings: radial and axial. Radial loads on bearings are perpendicular to the long axis of the shaft. The force exerted by the shaft of a giant electric motor’s rotor on the case is an example of a radial load. Ball bearings are great at handling radial loads, but roller bearings, with more surface area along the roller than the point contact of a ball, are even better.An axial load might be a CNC router’s spindle being pressed up into the motor during an overly ambitious plunge cut with an end mill. Because the grooves in the inner and outer races of these bearings can’t be very deep, there’s not much for the rolling element to press against in the axial direction, resulting in poor performance in that dimension|https://hackaday.com/2018/02/14/mechanisms-bearings/|
 |7|motor shield|it is a driver modulus for motors|https://robokits.co.in/arduino/shield/l293d-based-arduino-motor-shield|
-
+|8|DC Motor|electric energy is converted to mechanical energy|https://www.ijert.org/phocadownload/V2l12/IJERTV2ls120131.pdf|
 # conveyor belt
 ![](https://image.slidesharecdn.com/ctae2-140409094318-phpapp02/95/conveyor-belt-3-638.jpg?cb=1397036709)
                              

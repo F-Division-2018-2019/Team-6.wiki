@@ -41,7 +41,7 @@ robust|0|0|0|***|0|
 3.robot should be easy to use
 4.robot should be robust
 
-Based on the information gathered through interaction with client, initial survey and completing phase 1.1 the problem statement is formulated as follows
+### Based on the information gathered through interaction with client, initial survey and completing phase 1.1 the problem statement is formulated as follows
 
 "Design a robot and a conveyor, which are affordable,it should consume less time in shifting objects, should be easy to use and robust ".
 

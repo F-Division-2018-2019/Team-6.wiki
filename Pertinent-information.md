@@ -1,4 +1,10 @@
- # **parts pick of pick and place robot**  
+# pick and place robot
+
+ A pick and place robot is the one which is used to pick up an object and place it in the desired location. It can be a cylindrical robot providing movement in horizontal, vertical and rotational axes, a spherical robot providing two rotational and one linear movement, an articulate robot.
+
+![](http://i.stack.imgur.com/RqzaB.jpg)
+
+# **parts pick of pick and place robot**  
                             
 •	A Rover: It is the main body of the robot consisting of several rigid bodies like a cylinder or a sphere, joints and links. It is also known as a manipulator
 
@@ -9,6 +15,47 @@
 •	Sensors: They are used to sense the internal as well as the external state to make sure the robot functions smoothly as a whole. Sensors involve touch sensors, IR sensors etc.
 
 •	Controller: It is used to control the actuators based on the sensor feedback and thus control the motion of each and every joint and eventually the movement of the end effector.  
+
+
+## mechanics involved 
+A robotic arm is a type of mechanical arm, usually programmable, with similar functions to a human arm; the links of manipulator are connected by joints allowing either rotational motion or translation displacement. The links of manipulator can be considered to form a kinematic chain. The terminus of the kinematic chain of the manipulator is called the end effectors and it is analogous to human hand.
+
+Degree of freedom is a joint on the arm, a place where it can be bend or rotate or translate. We can typically identify the number of degrees of freedom by the number of actuators on the robot arm. So for simplicity it is treated as separate subsystem in basic robotic arm design.
+The robot workspace is a collection of points that the end effector can reach. The workspace is dependent on the DOF angle/translation limitations, the arm link lengths, the angle at which something must be picked up. The workspace is highly dependent on the robot configuration.
+
+### rotation of robot
+
+For rotation of robot we can use a stepper motor or a simple pneumatic can be used. stepper motor needs a electronic circuits for control and an additional bearing support for 360 degree rotation. we prefer stepper motor only.
+
+### grippers 
+grippers are the parts fitted to the robot which are helpful for holding the objects.
+
+types of grippers:-
+1.	Vacuum grippers 
+2.	Pneumatic grippers
+3.	Hydraulic grippers 
+4.	Servo-electric grippers
+5.	Magnetic grippers
+
+Vacuum grippers:- The vacuum grippers has been the standard in manufacturing because of its high level of flexibility. This type of robot grippers uses a rubber or polyurethane section cup to pick up items.
+Hydraulic grippers:- The hydraulic gripper provides the most strength and is often used for applications that require significant amounts of force. These robotic grippers generate their strength from pumps that that can provide up to 2000psi.
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Suction-lifter-one-cup.jpg/1200px-Suction-lifter-one-cup.jpg)
+
+Pneumatic grippers:- The pneumatic grippers is popular due to its compact size and light weight. It can easily be incorporated into tight spaces, which can be helpful in the manufacturing industry.
+Servo-electric grippers:- The servo electric gripper appears more and more in industrial settings, due to fact that it is easy to control. Electronic motors control the movement of the gripper jaws.
+![](https://cdn.thingiverse.com/renders/ad/62/cc/91/e3/IMG_0367_preview_featured.JPG)
+
+Magnetic grippers:- *electromagnets 
+                    *Permanent magnets 
+
+Electromagnets:- Electromagnets grippers include a controller unit and a dc power for handling the materials. This type of grippers is easy to control, and very effective in releasing the part at the end of the operation than the permanent magnets.
+
+
+Permanent magnets:- Permanent magnets do not require any sort of external power as like the electromagnets for handling the materials. After this grippers grasps a work part, an additional device called astripper push- off pin will be require to separate the work part from the magnet.
+ 
+### design
+In constructing the arm, we made use of five servo motors since our structure allows movement in all three dimensions. There is a servo motor at the base, which allows for angular movement of the whole structure; other two at the shoulder and elbow to allow the upward and downward movement of the arm; one for the movement wrist while the last servo motor at the end effector allows for the gripping of object.
+The serial arm is a four degree of freedom system. Three DOF control the position of arm in the cartesian pace, one for wrist orientation and one additional servo for actuating gripper.
 
 ## Sensors  
 Sensors allow a robot to accomplish more complex tasks autonomously.
@@ -25,6 +72,7 @@ sensor may be classified according to what they measure
 4.force and torque
 5.vision
 6.position
+
 ### Proximity perception
 Proximity sensors measure the presence of objects within a specified distance range
 they are used to grasp objects and avoid obstacles 
@@ -34,46 +82,19 @@ Sensors in proximity perception
 3.hall effect(perceive only ferromagnetic materials,may be small ,robust, and cheap)
 4.capacitive(perceive any object,binary output,high accuracy only when calibrated for a particular object)
 5.optical(infrared light)
-## mechanics involved 
-A robotic arm is a type of mechanical arm, usually programmable, with similar functions to a human arm; the links of manipulator are connected by joints allowing either rotational motion or translation displacement. The links of manipulator can be considered to form a kinematic chain. The terminus of the kinematic chain of the manipulator is called the end effectors and it is analogous to human hand.
 
-Degree of freedom is a joint on the arm, a place where it can be bend or rotate or translate. We can typically identify the number of degrees of freedom by the number of actuators on the robot arm. So for simplicity it is treated as separate subsystem in basic robotic arm design.
-The robot workspace is a collection of points that the end effector can reach. The workspace is dependent on the DOF angle/translation limitations, the arm link lengths, the angle at which something must be picked up. The workspace is highly dependent on the robot configuration.
+![](https://www.wayneandlayne.com/files/bricktronics/parts/ultrasonic.png)
 
-Robot is mainly divided into three parts:-
-1.	Robotic arm to hold and release object.
-2.	Lead screw assembly to move the arm up and down.
-3.	Electronics circuits for the controls.
-
-Types of gripers:-
-1.	Vacuum grippers 
-2.	Pneumatic grippers
-3.	Hydraulic grippers 
-4.	Servo-electric grippers
-5.	Magnetic grippers
-
-Vacuum grippers:- The vacuum grippers has been the standard in manufacturing because of its high level of flexibility. This type of robot grippers uses a rubber or polyurethane section cup to pick up items.
-Hydraulic grippers:- The hydraulic gripper provides the most strength and is often used for applications that require significant amounts of force. These robotic grippers generate their strength from pumps that that can provide up to 2000psi.
-
-Pneumatic grippers:- The pneumatic grippers is popular due to its compact size and light weight. It can easily be incorporated into tight spaces, which can be helpful in the manufacturing industry.
-Servo-electric grippers:- The servo electric gripper appears more and more in industrial settings, due to fact that it is easy to control. Electronic motors control the movement of the gripper jaws.
-
-Magnetic grippers:- *electromagnets 
-                    *Permanent magnets 
-
-Electromagnets:- Electromagnets grippers include a controller unit and a dc power for handling the materials. This type of grippers is easy to control, and very effective in releasing the part at the end of the operation than the permanent magnets.
-Permanent magnets:- Permanent magnets do not require any sort of external power as like the electromagnets for handling the materials. After this grippers grasps a work part, an additional device called astripper push- off pin will be require to separate the work part from the magnet.
- 
-Design:-
-In constructing the arm, we made use of five servo motors since our structure allows movement in all three dimensions. There is a servo motor at the base, which allows for angular movement of the whole structure; other two at the shoulder and elbow to allow the upward and downward movement of the arm; one for the movement wrist while the last servo motor at the end effector allows for the gripping of object.
-The serial arm is a four degree of freedom system. Three DOF control the position of arm in the cartesian pace, one for wrist orientation and one additional servo for actuating gripper.
-
-Servo motor:-
-Servo motors are dc motors with built in gearing and feedback control loop circuitry and they don’t require motor controllers. These motors are mainly used for robots.
-It consist of three wires that is black is for ground, red is for power and yellow is the signal wire. 
-These motors are operated under range of voltages from 4.8v-6v.
-
-
+### materials required
 IR sensor:-
 It is an electronic device that use to sense the things around it. It can sensor heat of an object and detects the motion. This does not emit any radiation rather it sense the radiation.
+
+dc motors:-
+dc motor is used to convert direct current electrical energy into mechanical energy. All types of dc motors have internal mechanism either electrchemical or electronic to periodically change the direction of current flow in part of motor.
+
+stepper motor:-
+it is used for 360 degree rotation of robot.
+
+bread board:-
+it is generally used for prototyping of electronics.
 

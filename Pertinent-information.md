@@ -94,15 +94,19 @@ it is used for power supply
 
 stepper motor:-
 it is used for 360 degree rotation of robot.
+![](http://www.the-diy-life.com/wp-content/uploads/2017/01/arduino-stepper-motor-control-with-pololu-driver.jpg)
 
 bread board:-
 it is generally used for prototyping of electronics.
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/400_points_breadboard.jpg/1200px-400_points_breadboard.jpg)
 
 ball bearings:-
 it is used to reduce rotational friction. it is a type of rolling element bearing that use balls to maintain the separation between the bearing races
+![](http://image.made-in-china.com/2f0j00KBqTPnHywSks/Ball-Bearings-6204ZZ-.jpg)
 
 motor shield:-
 it is a driver modulus for motors that allows you to use Arduino to control the working speed and direction of motor.
+![](https://statics3.seeedstudio.com/images/product/4A%20motor%20shield.jpg)
 
 ##  existing solutions
 ### 1. pick and place robotic arm

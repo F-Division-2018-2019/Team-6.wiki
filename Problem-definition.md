@@ -47,14 +47,14 @@ robust|0|0|0|***|0|
 
 |Identify constraints           |
 |-------------------------------|
-|1.weight should not exceed 50gm|
+|1.weight of the robot should not exceed 1 kg|
 |2.the whole process should fit under the area 1.5 ft * 1.5 ft| 
 |3.the dimensions should be 15cm*15cm*20cm|
 |4.the cost should not exceed Rs.4000|
 |5.round and cube shaped|
 
 ## Revised problem definition:
-"Design a robot and a conveyor, which are affordable, consume less time in shifting objects, easy to use and robust.The total cost should not exceed rs.4000/-. The weight of the robot should be under 50 kg and its length,breadth and height should not exceed 15cm,15cm and20cm respectively.The boxes should be of round and cube shape.This whole project should fit under the area 15 ft*15 ft".
+"Design a robot and a conveyor, which are affordable, consume less time in shifting objects, easy to use and robust.The total cost should not exceed rs.4000/-. The weight of the robot should be under 1 kg and its length,breadth and height should not exceed 15cm,15cm and20cm respectively.The boxes should be of round and cube shape.This whole project should fit under the area 1.5 ft*1.5 ft".
 
 |Establish functions               |
 |---------------------------------|
@@ -64,7 +64,7 @@ robust|0|0|0|***|0|
 |4.Robot should be able to rotate to shift the objects|
 
 ## Revised problem definition
-"Design a automatic robot and a conveyor, which are affordable,which consume less time to shift objects, easy to use and robust.The total cost should not exceed rs.4000/-.The weight of the robot should be under 50 kg and its length,breadth and height should not exceed 15cm,15cm and20cm respectively. The boxes should be of round and cube shape. The robot should sense the shape of objects and it should be able to rotate to shift the respective boxes.It should display the number of boxes shifted.This whole project should fit under the area 15ft*15ft.
+"Design a automatic robot and a conveyor, which are affordable,which consume less time to shift objects, easy to use and robust.The total cost should not exceed rs.4000/-.The weight of the robot should be under 1 kg and its length,breadth and height should not exceed 15cm,15cm and20cm respectively. The boxes should be of round and cube shape. The robot should sense the shape of objects and it should be able to rotate to shift the respective boxes.It should display the number of boxes shifted.This whole project should fit under the area 1.5ft*1.5ft.
 
 
 

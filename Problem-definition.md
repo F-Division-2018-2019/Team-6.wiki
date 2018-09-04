@@ -22,7 +22,8 @@
 |----------------------------|------------|
 1.age group                  |generally adults for industrial use|
 2.based on the way the robot is used|it should be flexible|
-3.
+3.Based on the weight of other conveyors and the weight that it can carry the boxes|the conveyors minimum weight should be 125gm
+4.Based on the cost of competing products in the market|cost should be in the range rs.1000 to rs.4000
 pair wise comparison
 
 |objective   |affordable   |good looking|easy to use|robust|
@@ -33,4 +34,16 @@ easy to use|0|1|***|0|
 robust|0|1|1|***|
 
 Based on the information gathered through interaction with client, initial survey and completing phase 1.1 the problem statement is formulated as follows
+
+"Design a robot and a conveyor, which are affordable,good looking,easy to use and they must be robust".
+
+Identify constraints
+1.weight should not exceed 50gm
+2.the whole process should fit under the area 1.5 ft * 1.5 ft 
+3.the dimensions should be 15cm*15cm*20cm
+4.the cost should not exceed Rs.4000
+5.round and cube shaped
+
+Revised problem definition:
+"Design a robot and a conveyor, which are affordable, good looking, easy to use and they must be robust.The total cost should not exceed rs.4000/-. The weight of the robot should be under 50 kg and its dimensions should not exceed 15 cm*15 cm*20 cm.the boxes should be of round and cube shape.This whole project should fit under the area 15 ft*15 ft".
 

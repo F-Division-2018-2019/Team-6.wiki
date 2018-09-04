@@ -81,30 +81,30 @@ Sensors in proximity perception
 2.inductive(perceive only ferromagnetic materials under the distance of 1mm)
 3.hall effect(perceive only ferromagnetic materials,may be small ,robust, and cheap)
 4.capacitive(perceive any object,binary output,high accuracy only when calibrated for a particular object)
-5.optical(infrared light)[3]
+5.optical(infrared light)[4]
 
 ![](https://www.wayneandlayne.com/files/bricktronics/parts/ultrasonic.png)
 
 ##  materials required
 
 ### IR sensor:-
-It is an electronic device that use to sense the things around it. It can sensor heat of an object and detects the motion. This does not emit any radiation rather it sense the radiation.[4]
+It is an electronic device that use to sense the things around it. It can sensor heat of an object and detects the motion. This does not emit any radiation rather it sense the radiation.
 ![](http://i.ebayimg.com/00/s/ODAwWDgwMA==/z/qjYAAOxyNo9Swu3S/$_3.JPG?set_id=880000500F)
 
 ### battery:-
-it is used for power supply[5]
+it is used for power supply
 ![](http://blog.alldiagtool.com/wp-content/uploads/2017/01/Battery.jpg)
 
 ### stepper motor:-
-it is used for 360 degree rotation of robot.[6]
+it is used for 360 degree rotation of robot.
 ![](http://www.the-diy-life.com/wp-content/uploads/2017/01/arduino-stepper-motor-control-with-pololu-driver.jpg)
 
 ### bread board:-
-it is generally used for prototyping of electronics.[7]
+it is generally used for prototyping of electronics.
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/400_points_breadboard.jpg/1200px-400_points_breadboard.jpg)
 
 ### ball bearings:-
-it is used to reduce rotational friction. it is a type of rolling element bearing that use balls to maintain the separation between the bearing races[8]
+it is used to reduce rotational friction. it is a type of rolling element bearing that use balls to maintain the separation between the bearing races
 ![](http://image.made-in-china.com/2f0j00KBqTPnHywSks/Ball-Bearings-6204ZZ-.jpg)
 
 ### motor shield:-
@@ -140,7 +140,7 @@ it is a driver modulus for motors that allows you to use Arduino to control the 
 ![](https://image.slidesharecdn.com/ctae2-140409094318-phpapp02/95/conveyor-belt-3-638.jpg?cb=1397036709)
                              
 Category: Derive mechanism design
-A tension adjustment mechanism for easy adjustment of belt tension  for the work transfer conveyor and its design method are presented here. since rotation torque is  transmitted using friction in a mechanism with a flat belt ,the conveyor belt tension ,the contact angle between the pulley and the belt, and the friction co efficient are  important design  parameters .In particular, the belt tension is a factor directly affecting the force of friction ,and an inappropriately adjusted belt frequently causes problem ,such a modeling .therefore ,the conveyor belt tension adjustment mechanism is a very important system.[9]
+A tension adjustment mechanism for easy adjustment of belt tension  for the work transfer conveyor and its design method are presented here. since rotation torque is  transmitted using friction in a mechanism with a flat belt ,the conveyor belt tension ,the contact angle between the pulley and the belt, and the friction co efficient are  important design  parameters .In particular, the belt tension is a factor directly affecting the force of friction ,and an inappropriately adjusted belt frequently causes problem ,such a modeling .therefore ,the conveyor belt tension adjustment mechanism is a very important system.[5]
 
 ![](https://upload.wikimedia.org/wikipedia/commons/b/bd/Roller-Bed-Conveyors.jpg)
 
@@ -185,5 +185,9 @@ The belt conveyors basically consists of the following components;
 3.1Extremaly pulley 
 3.2 Extremity parts (such as clamping straps)
        
-                
-    
+## reference
+1. https://www.robots.com/applications/pick-and-place
+   https://www.youtube.com/watch?v=IfojHo9cVOk
+2.https://www.elprocus.com/pick-n-place-robot/
+3.https://www.slideshare.net/IndusRoboticsClub/pick-and-place-mechanism-54482997?qid=4a605636-820b-4c12-9458-ddb4f65d1c2c&v=&b=&from_search=1
+4.https:/http://www.coalhandlingplants.com/conveyor-belt//www.engineersgarage.com/articles/sensors

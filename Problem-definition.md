@@ -26,16 +26,21 @@
 4.Based on the cost of competing products in the market|cost should be in the range rs.1000 to rs.4000
 pair wise comparison
 
-|objective   |affordable   |good looking|easy to use|robust|
-|------------|-------------|-----------|------------|------|
-affordable   |    ***      |    1      |     1 |    1      |
-good looking|0|***|0|0|0|
-easy to use|0|1|***|0|
-robust|0|1|1|***|
-
+|objective   |affordable   |good looking|easy to use|robust|score|
+|------------|-------------|-----------|------------|------|-----|
+affordable   |    ***      |    1      |     1 |    1      |  3  |
+good looking|0|***|0|0|0|0|
+easy to use|0|1|***|0|1|
+robust|0|1|1|***|2|
+Ranking of the objectives in decreasing order of their importance and the list is
+1.affordable
+2.robust
+3.easy to use
+4.good looking
+ 
 Based on the information gathered through interaction with client, initial survey and completing phase 1.1 the problem statement is formulated as follows
 
-"Design a robot and a conveyor, which are affordable,good looking,easy to use and they must be robust".
+"Design a robot and a conveyor, which are affordable,robust,easy to use and they must be good looking".
 
 Identify constraints
 1.weight should not exceed 50gm
@@ -45,6 +50,16 @@ Identify constraints
 5.round and cube shaped
 
 Revised problem definition:
-"Design a robot and a conveyor, which are affordable, good looking, easy to use and they must be robust.The total cost should not exceed rs.4000/-. The weight of the robot should be under 50 kg and its dimensions should not exceed 15 cm*15 cm*20 cm.the boxes should be of round and cube shape.This whole project should fit under the area 15 ft*15 ft".
+"Design a robot and a conveyor, which are affordable, robust, easy to use and they must be good looking.The total cost should not exceed rs.4000/-. The weight of the robot should be under 50 kg and its dimensions should not exceed 15 cm*15 cm*20 cm.the boxes should be of round and cube shape.This whole project should fit under the area 15 ft*15 ft".
+
+Establish functions
+1.Robot should sense the shape of the object
+2.Robot should display the no of round boxes and cube boxes shifted|
+3.Robot should be perform automatically|
+4.Robot should be able to rotate to shift the objects|-
+
+Revised problem definition
+"Design a automatic robot and a conveyor, which are affordable, robust, easy to use and they must be good looking.The total cost should not exceed rs.4000/-.The weight of the robot should be under 50 kg and its dimensions should not exceed 15 cm*15 cm*20 cm. The boxes should be of round and cube shape. The robot should sense the shape of objects and it should be able to rotate to shift the respective boxes.It should display the number of boxes shifted.This whole project should fit under the area 15 ft*15 ft.
+
 
 

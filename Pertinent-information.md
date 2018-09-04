@@ -135,6 +135,8 @@ it is a driver modulus for motors that allows you to use Arduino to control the 
 
 4.vaccum pick and place robot
 
+### imformation collected from various sources
+
 |sl.no| components or parts used| mechanism| links|
 |-----|----------------|----------|------|
 |1.|Ir sensor|IR photodiode is sensitive to IR light of same wavelength produced by IR LED.When IR light falls on the photodiode the resistances and these output voltages, change in proportion to the magnitude of IR light received.|https://www.quora.com/How-does-an-IR-sensor-work|

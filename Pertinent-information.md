@@ -136,7 +136,7 @@ it is a driver modulus for motors that allows you to use Arduino to control the 
 |7|motor shield|it is a driver modulus for motors|https://robokits.co.in/arduino/shield/l293d-based-arduino-motor-shield|
 
 # conveyor belt
-
+![](https://image.slidesharecdn.com/ctae2-140409094318-phpapp02/95/conveyor-belt-3-638.jpg?cb=1397036709)
                              
 Category: Derive mechanism design
 A tension adjustment mechanism for easy adjustment of belt tension  for the work transfer conveyor and its design method are presented here. since rotation torque is  transmitted using friction in a mechanism with a flat belt ,the conveyor belt tension ,the contact angle between the pulley and the belt, and the friction co efficient are  important design  parameters .In particular, the belt tension is a factor directly affecting the force of friction ,and an inappropriately adjusted belt frequently causes problem ,such a modeling .therefore ,the conveyor belt tension adjustment mechanism is a very important system.

@@ -158,7 +158,7 @@ This mechanism is composed of misium`s FA standard parts (bracket for adjusting 
 (3)  design of roller plate 
 Easy adjustment and maintenance of the assembly are thanks to this construction along with adoption of standard parts for cost reduction 
 
-Materials required for making conveyor belt:
+### Materials required for making conveyor belt:
 *2 long pieces of steel bar or L-bar, preferably with 8mm holes or slots. This should be wider than 30mm –I used 38mm L bar.
 *lengths of 25 mm outer diameter PVC tube often sold in 2 meter lengths with a tulip end .
 *Roller skate bearings-cheap ones are fine

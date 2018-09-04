@@ -25,7 +25,7 @@ The robot workspace is a collection of points that the end effector can reach. T
 
 ### rotation of robot
 
-For rotation of robot we can use a stepper motor or a simple pneumatic can be used. stepper motor needs a electronic circuits for control and an additional bearing support for 360 degree rotation. we prefer stepper motor only.
+For rotation of robot we can use a stepper motor or a simple pneumatic can be used. stepper motor needs a electronic circuits for control and an additional bearing support for 360 degree rotation. we prefer stepper motor only.[3]
 
 ### grippers 
 grippers are the parts fitted to the robot which are helpful for holding the objects.
@@ -38,17 +38,17 @@ types of grippers:-
 5.	Magnetic grippers
 
 Vacuum grippers:- The vacuum grippers has been the standard in manufacturing because of its high level of flexibility. This type of robot grippers uses a rubber or polyurethane section cup to pick up items.
-Hydraulic grippers:- The hydraulic gripper provides the most strength and is often used for applications that require significant amounts of force. These robotic grippers generate their strength from pumps that that can provide up to 2000psi.
+Hydraulic grippers:- The hydraulic gripper provides the most strength and is often used for applications that require significant amounts of force. These robotic grippers generate their strength from pumps that that can provide up to 2000psi.[2]
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Suction-lifter-one-cup.jpg/1200px-Suction-lifter-one-cup.jpg)
 
 Pneumatic grippers:- The pneumatic grippers is popular due to its compact size and light weight. It can easily be incorporated into tight spaces, which can be helpful in the manufacturing industry.
-Servo-electric grippers:- The servo electric gripper appears more and more in industrial settings, due to fact that it is easy to control. Electronic motors control the movement of the gripper jaws.
+Servo-electric grippers:- The servo electric gripper appears more and more in industrial settings, due to fact that it is easy to control. Electronic motors control the movement of the gripper jaws.[2]
 ![](https://cdn.thingiverse.com/renders/ad/62/cc/91/e3/IMG_0367_preview_featured.JPG)
 
 Magnetic grippers:- *electromagnets 
                     *Permanent magnets 
 
-Electromagnets:- Electromagnets grippers include a controller unit and a dc power for handling the materials. This type of grippers is easy to control, and very effective in releasing the part at the end of the operation than the permanent magnets.
+Electromagnets:- Electromagnets grippers include a controller unit and a dc power for handling the materials. This type of grippers is easy to control, and very effective in releasing the part at the end of the operation than the permanent magnets.[2]
 
 
 Permanent magnets:- Permanent magnets do not require any sort of external power as like the electromagnets for handling the materials. After this grippers grasps a work part, an additional device called astripper push- off pin will be require to separate the work part from the magnet.[2]

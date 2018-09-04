@@ -206,7 +206,9 @@ youtube videos, journals, patents, books, local shops and online sites.
 4.https:/http://www.coalhandlingplants.com/conveyor-belt//www.engineersgarage.com/articles/sensors
 http://home.deib.polimi.it/restelli/MyWebSite/pdf/sensor-actuators.pdf
 ### other links
-https://www.youtube.com/watch?v=lu735ECpGXc
-https://en.wikipedia.org/wiki/Industrial_robot
-https://www.robots.com/applications/pick-and-place
+1.https://www.youtube.com/watch?v=lu735ECpGXc
+2.https://en.wikipedia.org/wiki/Industrial_robot
+3.https://www.robots.com/applications/pick-and-place
+4.http://www.iosrjournals.org/iosr-jeee/Papers/Vol12%20Issue%202/Version-3/F1202033841.pdf
+
 

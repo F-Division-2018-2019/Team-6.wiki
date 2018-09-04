@@ -121,6 +121,7 @@ it is generally used for prototyping of electronics.
 |5|Actuators| It actually actuates the robot|https://www.emerson.com/en-in/automation/valves-actuators-regulators/actuators|
 
 # conveyor belt
+https://www.slideshare.net/AnkitSukhwal/conveyor-belt-33324180
                              
 Category: Derive mechanism design
 A tension adjustment mechanism for easy adjustment of belt tension  for the work transfer conveyor and its design method are presented here. since rotation torque is  transmitted using friction in a mechanism with a flat belt ,the conveyor belt tension ,the contact angle between the pulley and the belt, and the friction co efficient are  important design  parameters .In particular, the belt tension is a factor directly affecting the force of friction ,and an inappropriately adjusted belt frequently causes problem ,such a modeling .therefore ,the conveyor belt tension adjustment mechanism is a very important system.

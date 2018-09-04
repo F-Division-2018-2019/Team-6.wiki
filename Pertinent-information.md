@@ -1,7 +1,5 @@
 # pick and place robot
 
-## sources: youtube videos, journals, patents, books, local shops and online sites.
-
  A pick and place robot is the one which is used to pick up an object and place it in the desired location. It can be a cylindrical robot providing movement in horizontal, vertical and rotational axes, a spherical robot providing two rotational and one linear movement, an articulate robot."[1]
 
 ![](http://i.stack.imgur.com/RqzaB.jpg)
@@ -191,6 +189,11 @@ The belt conveyors basically consists of the following components;
 3. Extremaly unit 
 3.1Extremaly pulley 
 3.2 Extremity parts (such as clamping straps)
+
+## sources: 
+
+youtube videos, journals, patents, books, local shops and online sites.
+
        
 ## reference
 1. https://www.robots.com/applications/pick-and-place

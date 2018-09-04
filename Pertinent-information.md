@@ -4,7 +4,7 @@
 
 ![](http://i.stack.imgur.com/RqzaB.jpg)
 
-# **parts pick of pick and place robot**  
+# **parts of pick and place robot**  
                             
 •	A Rover: It is the main body of the robot consisting of several rigid bodies like a cylinder or a sphere, joints and links. It is also known as a manipulator
 

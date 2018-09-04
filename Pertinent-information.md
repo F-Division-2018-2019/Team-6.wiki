@@ -130,7 +130,7 @@ it is a driver modulus for motors that allows you to use Arduino to control the 
 |1.|Ir sensor|it is used to detect obstacles or objects around it|https://www.elprocus.com/infrared-ir-sensor-circuit-and-working/|
 |2|stepper motor|it is used to rotation of robot|https://learn.adafruit.com/all-about-stepper-motors/what-is-a-stepper-motor|
 |3|bread board|used for prototyping|https://en.wikipedia.org/wiki/Breadboard|
-|4|pneumatic gripper|used for holding items|http://www|.agi-automation.com/product-category/pneumatic-grippers/|
+|4|pneumatic gripper|used for holding items|http://www.agi-automation.com/product-category/pneumatic-grippers/|
 |5|Actuators| It actually actuates the robot|https://www.emerson.com/en-in/automation/valves-actuators-regulators/actuators|
 |6|ball bearings|it is used to reduce rotational friction|https://en.wikipedia.org/wiki/Ball_bearing|
 |7|motor shield|it is a driver modulus for motors|https://robokits.co.in/arduino/shield/l293d-based-arduino-motor-shield|

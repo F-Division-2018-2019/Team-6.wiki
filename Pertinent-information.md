@@ -45,9 +45,7 @@ Hydraulic grippers:- The hydraulic gripper provides the most strength and is oft
 Servo-electric grippers:- The servo electric gripper appears more and more in industrial settings, due to fact that it is easy to control. Electronic motors control the movement of the gripper jaws.[2]
 ![](https://cdn.thingiverse.com/renders/ad/62/cc/91/e3/IMG_0367_preview_featured.JPG)
 
- Magnetic grippers:- *electromagnets
- 
-                    *Permanent magnets 
+ Magnetic grippers:- *electromagnet *Permanent magnets 
 
  Electromagnets:- Electromagnets grippers include a controller unit and a dc power for handling the materials. This type of grippers is easy to control, and very effective in releasing the part at the end of the operation than the permanent magnets.[2]
 

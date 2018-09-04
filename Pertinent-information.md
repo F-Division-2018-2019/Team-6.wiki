@@ -111,6 +111,8 @@ it is generally used for prototyping of electronics.
 
 ![](https://i.stack.imgur.com/Ho1tN.jpg)
 
+imformation collected from various sources
+
 |sl no.|components or parts used|mechanism/working priciple identified|links|
 |------|-------------------------|-------------------------------------|-----|
 |       |electronics/mechanical  |                                     |     |

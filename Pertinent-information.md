@@ -1,6 +1,6 @@
 # pick and place robot
 
- A pick and place robot is the one which is used to pick up an object and place it in the desired location. It can be a cylindrical robot providing movement in horizontal, vertical and rotational axes, a spherical robot providing two rotational and one linear movement, an articulate robot.
+ A pick and place robot is the one which is used to pick up an object and place it in the desired location. It can be a cylindrical robot providing movement in horizontal, vertical and rotational axes, a spherical robot providing two rotational and one linear movement, an articulate robot."[1]
 
 ![](http://i.stack.imgur.com/RqzaB.jpg)
 
@@ -14,14 +14,14 @@
 
 •	Sensors: They are used to sense the internal as well as the external state to make sure the robot functions smoothly as a whole. Sensors involve touch sensors, IR sensors etc.
 
-•	Controller: It is used to control the actuators based on the sensor feedback and thus control the motion of each and every joint and eventually the movement of the end effector.  
+•	Controller: It is used to control the actuators based on the sensor feedback and thus control the motion of each and every joint and eventually the movement of the end effector.[2]
 
 
 ## mechanics involved 
 A robotic arm is a type of mechanical arm, usually programmable, with similar functions to a human arm; the links of manipulator are connected by joints allowing either rotational motion or translation displacement. The links of manipulator can be considered to form a kinematic chain. The terminus of the kinematic chain of the manipulator is called the end effectors and it is analogous to human hand.
 
 Degree of freedom is a joint on the arm, a place where it can be bend or rotate or translate. We can typically identify the number of degrees of freedom by the number of actuators on the robot arm. So for simplicity it is treated as separate subsystem in basic robotic arm design.
-The robot workspace is a collection of points that the end effector can reach. The workspace is dependent on the DOF angle/translation limitations, the arm link lengths, the angle at which something must be picked up. The workspace is highly dependent on the robot configuration.
+The robot workspace is a collection of points that the end effector can reach. The workspace is dependent on the DOF angle/translation limitations, the arm link lengths, the angle at which something must be picked up. The workspace is highly dependent on the robot configuration.[2]
 
 ### rotation of robot
 
@@ -51,11 +51,11 @@ Magnetic grippers:- *electromagnets
 Electromagnets:- Electromagnets grippers include a controller unit and a dc power for handling the materials. This type of grippers is easy to control, and very effective in releasing the part at the end of the operation than the permanent magnets.
 
 
-Permanent magnets:- Permanent magnets do not require any sort of external power as like the electromagnets for handling the materials. After this grippers grasps a work part, an additional device called astripper push- off pin will be require to separate the work part from the magnet.
+Permanent magnets:- Permanent magnets do not require any sort of external power as like the electromagnets for handling the materials. After this grippers grasps a work part, an additional device called astripper push- off pin will be require to separate the work part from the magnet.[2]
  
 ### design
 In constructing the arm, we made use of five servo motors since our structure allows movement in all three dimensions. There is a servo motor at the base, which allows for angular movement of the whole structure; other two at the shoulder and elbow to allow the upward and downward movement of the arm; one for the movement wrist while the last servo motor at the end effector allows for the gripping of object.
-The serial arm is a four degree of freedom system. Three DOF control the position of arm in the cartesian pace, one for wrist orientation and one additional servo for actuating gripper.
+The serial arm is a four degree of freedom system. Three DOF control the position of arm in the cartesian pace, one for wrist orientation and one additional servo for actuating gripper.[2]
 
 ## Sensors  
 Sensors allow a robot to accomplish more complex tasks autonomously.
@@ -81,35 +81,35 @@ Sensors in proximity perception
 2.inductive(perceive only ferromagnetic materials under the distance of 1mm)
 3.hall effect(perceive only ferromagnetic materials,may be small ,robust, and cheap)
 4.capacitive(perceive any object,binary output,high accuracy only when calibrated for a particular object)
-5.optical(infrared light)
+5.optical(infrared light)[3]
 
 ![](https://www.wayneandlayne.com/files/bricktronics/parts/ultrasonic.png)
 
 ##  materials required
 
 ### IR sensor:-
-It is an electronic device that use to sense the things around it. It can sensor heat of an object and detects the motion. This does not emit any radiation rather it sense the radiation.
+It is an electronic device that use to sense the things around it. It can sensor heat of an object and detects the motion. This does not emit any radiation rather it sense the radiation.[4]
 ![](http://i.ebayimg.com/00/s/ODAwWDgwMA==/z/qjYAAOxyNo9Swu3S/$_3.JPG?set_id=880000500F)
 
 ### battery:-
-it is used for power supply
+it is used for power supply[5]
 ![](http://blog.alldiagtool.com/wp-content/uploads/2017/01/Battery.jpg)
 
 ### stepper motor:-
-it is used for 360 degree rotation of robot.
+it is used for 360 degree rotation of robot.[6]
 ![](http://www.the-diy-life.com/wp-content/uploads/2017/01/arduino-stepper-motor-control-with-pololu-driver.jpg)
 
 ### bread board:-
-it is generally used for prototyping of electronics.
+it is generally used for prototyping of electronics.[7]
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/400_points_breadboard.jpg/1200px-400_points_breadboard.jpg)
 
 ### ball bearings:-
-it is used to reduce rotational friction. it is a type of rolling element bearing that use balls to maintain the separation between the bearing races
+it is used to reduce rotational friction. it is a type of rolling element bearing that use balls to maintain the separation between the bearing races[8]
 ![](http://image.made-in-china.com/2f0j00KBqTPnHywSks/Ball-Bearings-6204ZZ-.jpg)
 
 ### motor shield:-
 it is a driver modulus for motors that allows you to use Arduino to control the working speed and direction of motor.
-![](https://statics3.seeedstudio.com/images/product/4A%20motor%20shield.jpg)
+![](https://statics3.seeedstudio.com/images/product/4A%20motor%20shield.jpg)[9]
 
 ##  existing solutions
 ### 1. pick and place robotic arm
@@ -140,7 +140,7 @@ it is a driver modulus for motors that allows you to use Arduino to control the 
 ![](https://image.slidesharecdn.com/ctae2-140409094318-phpapp02/95/conveyor-belt-3-638.jpg?cb=1397036709)
                              
 Category: Derive mechanism design
-A tension adjustment mechanism for easy adjustment of belt tension  for the work transfer conveyor and its design method are presented here. since rotation torque is  transmitted using friction in a mechanism with a flat belt ,the conveyor belt tension ,the contact angle between the pulley and the belt, and the friction co efficient are  important design  parameters .In particular, the belt tension is a factor directly affecting the force of friction ,and an inappropriately adjusted belt frequently causes problem ,such a modeling .therefore ,the conveyor belt tension adjustment mechanism is a very important system.
+A tension adjustment mechanism for easy adjustment of belt tension  for the work transfer conveyor and its design method are presented here. since rotation torque is  transmitted using friction in a mechanism with a flat belt ,the conveyor belt tension ,the contact angle between the pulley and the belt, and the friction co efficient are  important design  parameters .In particular, the belt tension is a factor directly affecting the force of friction ,and an inappropriately adjusted belt frequently causes problem ,such a modeling .therefore ,the conveyor belt tension adjustment mechanism is a very important system.[9]
 
 ![](https://upload.wikimedia.org/wikipedia/commons/b/bd/Roller-Bed-Conveyors.jpg)
 

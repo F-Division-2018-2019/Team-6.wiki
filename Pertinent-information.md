@@ -89,8 +89,8 @@ Sensors in proximity perception
 IR sensor:-
 It is an electronic device that use to sense the things around it. It can sensor heat of an object and detects the motion. This does not emit any radiation rather it sense the radiation.
 
-dc motors:-
-dc motor is used to convert direct current electrical energy into mechanical energy. All types of dc motors have internal mechanism either electrchemical or electronic to periodically change the direction of current flow in part of motor.
+battery:-
+it is used for power supply
 
 stepper motor:-
 it is used for 360 degree rotation of robot.
@@ -112,6 +112,13 @@ it is generally used for prototyping of electronics.
 ![](https://i.stack.imgur.com/Ho1tN.jpg)
 
 
+|sl.no| components or parts used| mechanism| links|
+|-----|----------------|----------|------|
+|1.|Ir sensor|it is used to detect obstacles or objects around it|https://www.elprocus.com/infrared-ir-sensor-circuit-and-working/|
+|2|stepper motor|it is used to rotation of robot|https://learn.adafruit.com/all-about-stepper-motors/what-is-a-stepper-motor|
+|3|bread board|used for prototyping|https://en.wikipedia.org/wiki/Breadboard|
+|4|pneumatic gripper|used for holding items|http://www|.agi-automation.com/product-category/pneumatic-grippers/|
+|5|Actuators| It actually actuates the robot|https://www.emerson.com/en-in/automation/valves-actuators-regulators/actuators|
 
 # conveyor belt
                              

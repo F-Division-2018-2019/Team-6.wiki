@@ -188,6 +188,9 @@ The belt conveyors basically consists of the following components;
 ## reference
 1. https://www.robots.com/applications/pick-and-place
    https://www.youtube.com/watch?v=IfojHo9cVOk
+
 2.https://www.elprocus.com/pick-n-place-robot/
+
 3.https://www.slideshare.net/IndusRoboticsClub/pick-and-place-mechanism-54482997?qid=4a605636-820b-4c12-9458-ddb4f65d1c2c&v=&b=&from_search=1
+
 4.https:/http://www.coalhandlingplants.com/conveyor-belt//www.engineersgarage.com/articles/sensors

@@ -1,6 +1,6 @@
 # pick and place robot
 
-##sources: youtube videos, journals, patents, books, local shops and online sites.
+## sources: youtube videos, journals, patents, books, local shops and online sites.
 
  A pick and place robot is the one which is used to pick up an object and place it in the desired location. It can be a cylindrical robot providing movement in horizontal, vertical and rotational axes, a spherical robot providing two rotational and one linear movement, an articulate robot."[1]
 
@@ -111,7 +111,7 @@ it is used to reduce rotational friction. it is a type of rolling element bearin
 
 ### motor shield:-
 it is a driver modulus for motors that allows you to use Arduino to control the working speed and direction of motor.
-![](https://statics3.seeedstudio.com/images/product/4A%20motor%20shield.jpg)[9]
+![](https://statics3.seeedstudio.com/images/product/4A%20motor%20shield.jpg)
 
 ##  existing solutions
 ### 1. pick and place robotic arm
@@ -197,3 +197,4 @@ The belt conveyors basically consists of the following components;
 
 4.https:/http://www.coalhandlingplants.com/conveyor-belt//www.engineersgarage.com/articles/sensors
 http://home.deib.polimi.it/restelli/MyWebSite/pdf/sensor-actuators.pdf
+

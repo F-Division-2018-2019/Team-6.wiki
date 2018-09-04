@@ -51,7 +51,7 @@ Based on the information gathered through interaction with client, initial surve
 |5.round and cube shaped|
 
 Revised problem definition:
-"Design a robot and a conveyor, which are affordable, robust, easy to use and they must be good looking.The total cost should not exceed rs.4000/-. The weight of the robot should be under 50 kg and its dimensions should not exceed 15 cm*15 cm*20 cm.the boxes should be of round and cube shape.This whole project should fit under the area 15 ft*15 ft".
+"Design a robot and a conveyor, which are affordable, robust, easy to use and they must be good looking.The total cost should not exceed rs.4000/-. The weight of the robot should be under 50 kg and its length,breadth and height should not exceed 15cm,15cm and20cm respectively.The boxes should be of round and cube shape.This whole project should fit under the area 15 ft*15 ft".
 
 |Establish functions               |
 |---------------------------------|
@@ -61,7 +61,7 @@ Revised problem definition:
 |4.Robot should be able to rotate to shift the objects|
 
 Revised problem definition
-"Design a automatic robot and a conveyor, which are affordable, robust, easy to use and they must be good looking.The total cost should not exceed rs.4000/-.The weight of the robot should be under 50 kg and its dimensions should not exceed 15 cm*15 cm*20 cm. The boxes should be of round and cube shape. The robot should sense the shape of objects and it should be able to rotate to shift the respective boxes.It should display the number of boxes shifted.This whole project should fit under the area 15 ft*15 ft.
+"Design a automatic robot and a conveyor, which are affordable, robust, easy to use and they must be good looking.The total cost should not exceed rs.4000/-.The weight of the robot should be under 50 kg and its length,breadth and height should not exceed 15cm,15cm and20cm respectively. The boxes should be of round and cube shape. The robot should sense the shape of objects and it should be able to rotate to shift the respective boxes.It should display the number of boxes shifted.This whole project should fit under the area 15ft*15ft.
 
 
 

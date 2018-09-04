@@ -47,3 +47,4 @@ Identify constraints
 Revised problem definition:
 "Design a robot and a conveyor, which are affordable, good looking, easy to use and they must be robust.The total cost should not exceed rs.4000/-. The weight of the robot should be under 50 kg and its dimensions should not exceed 15 cm*15 cm*20 cm.the boxes should be of round and cube shape.This whole project should fit under the area 15 ft*15 ft".
 
+

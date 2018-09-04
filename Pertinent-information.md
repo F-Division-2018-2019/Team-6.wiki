@@ -205,3 +205,4 @@ http://home.deib.polimi.it/restelli/MyWebSite/pdf/sensor-actuators.pdf
 ### other links
 https://www.youtube.com/watch?v=lu735ECpGXc
 https://en.wikipedia.org/wiki/Industrial_robot
+https://www.robots.com/applications/pick-and-place

@@ -111,3 +111,10 @@ it is generally used for prototyping of electronics.
 
 ![](https://i.stack.imgur.com/Ho1tN.jpg)
 
+|sl no.|components or parts used|mechanism/working priciple identified|links|
+|------|-------------------------|-------------------------------------|-----|
+|       |electronics/mechanical  |                                     |     |
+|1.|IR sensor|it is used to sense nearby obstacles or objects|https://www.elprocus.com/infrared-ir-sensor-circuit-and-working/|
+|2.|dc motor|it is used to convert direct electric current into mechanical energy|https://www.electrical4u.com/dc-motor-or-direct-current-motor/|
+|3.|stepper motor|used for rotation of robot|https://en.wikipedia.org/wiki/Stepper_motor|
+|4.|breaqd board|used for prototyping electronics|http://wiring.org.co/learning/tutorials/breadboard/|

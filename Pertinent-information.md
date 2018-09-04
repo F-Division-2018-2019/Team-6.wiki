@@ -125,13 +125,10 @@ it is a driver modulus for motors that allows you to use Arduino to control the 
 ![](https://i.stack.imgur.com/Ho1tN.jpg)
 
 ## direct solutions
-
-1.pick and throw robot
+### 1.pick and throw robot
 2.octamotion pick and place robot
 3.arduino pick and place robot
 4.vaccum pick and place robot
-
-## imformation collected from various sources
 
 |sl.no| components or parts used| mechanism| links|
 |-----|----------------|----------|------|
@@ -180,7 +177,7 @@ Easy adjustment and maintenance of the assembly are thanks to this construction 
 *some plywood
 *A stepper motor and suitable controller  
 
-### ### MAIN ELEMENTS OF BELT CONVEYORS
+### MAIN ELEMENTS OF BELT CONVEYORS
  
 The belt conveyors basically consists of the following components;
 1. Aluminium profile conveyor belt supports 

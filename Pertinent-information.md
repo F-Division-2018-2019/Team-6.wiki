@@ -106,9 +106,6 @@ It is an electronic device that use to sense the things around it. It can sensor
 it is used for power supply
 ![](http://blog.alldiagtool.com/wp-content/uploads/2017/01/Battery.jpg)
 
-### stepper motor:-
-it is used for 360 degree rotation of robot.
-![](http://www.the-diy-life.com/wp-content/uploads/2017/01/arduino-stepper-motor-control-with-pololu-driver.jpg)
 
 ### bread board:-
 it is generally used for prototyping of electronics.
@@ -121,6 +118,11 @@ it is used to reduce rotational friction. it is a type of rolling element bearin
 ### motor shield:-
 it is a driver modulus for motors that allows you to use Arduino to control the working speed and direction of motor.
 ![](https://statics3.seeedstudio.com/images/product/4A%20motor%20shield.jpg)
+
+### servo motor:-
+a servo motor is a closed loop servomechanism that uses position feedback to control its motion and final position. It accepts either analogue or digital input and depending on position commanded for the output shaft.so in place of stepper motor we can use servo motor for mechanical purpose of robot.
+
+![](https://www.hiwin.com/images/100w_r_large.jpg)
 
 ##  existing solutions
 ### 1. pick and place robotic arm
@@ -143,7 +145,7 @@ it is a driver modulus for motors that allows you to use Arduino to control the 
 |sl.no| components or parts used| mechanism| links|
 |-----|----------------|----------|------|
 |1.|Ir sensor|IR photodiode is sensitive to IR light of same wavelength produced by IR LED.When IR light falls on the photodiode the resistances and these output voltages, change in proportion to the magnitude of IR light received.|https://www.quora.com/How-does-an-IR-sensor-work|
-|2|stepper motor|it uses the theory of operations for magnets to make the motor shaft turn a precise distance when a pulse of electricity is provided|https://www.elprocus.com/stepper-motor-types-advantages-applications/|
+|2|servo motor|it uses the theory of operations for magnets to make the motor shaft turn a precise distance when a pulse of electricity is provided|https://www.electrical4u.com/what-is-servo-motor/|
 |3|bread board|breadboard consists of holes which are used for placing the component terminals and then these tholes are connected to each other by wires|https://www.elprocus.com/a-brief-on-breadboard-basics-and-connections/\
 |4|pneumatic gripper|pneumatic grippers work using a piston to open and close their fingers/jaws. Air is compressed in the chamber of the piston and, according to the piston size, when it has enough pressure the air will make the piston move.|https://blog.robotiq.com/bid/65604/How-Pneumatic-End-Effectors-Work|
 |5|Actuators|The rotor and stator assemblies. These are commonly known as the primary and secondary windings within the motor. Voltage is applied to the stator assembly – the primary winding – which results in inducing the flow of current to the rotor assembly, or the secondary winding. The interaction of these two creates a magnetic field which results in motion|http://www.tigertek.com/servo-motor-resources/how-actuators-work-in-motion-control.html|

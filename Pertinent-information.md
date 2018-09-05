@@ -115,13 +115,6 @@ it is a driver modulus for motors that allows you to use Arduino to control the 
 
 ![](https://2.bp.blogspot.com/-3AedqXgSDiI/UK2Bf26TIrI/AAAAAAAAAZk/ks-hVOsWIqc/s1600/robot%2Barm%2B3.jpg)
 
-### 2. pick and place app control robot
-
-![](https://www.engineersgarage.com/sites/default/files/imagecache/Original/wysiwyg_imageupload/28714/mobile-robot3.gif)
-
-### 3. keyboard robot
-
-![](https://i.stack.imgur.com/Ho1tN.jpg)
 
 ## direct solutions
 

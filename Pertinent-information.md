@@ -266,7 +266,7 @@ http://home.deib.polimi.it/restelli/MyWebSite/pdf/sensor-actuators.pdf
 2.https://en.wikipedia.org/wiki/Industrial_robot
 3.https://www.robots.com/applications/pick-and-place
 4.http://www.iosrjournals.org/iosr-jeee/Papers/Vol12%20Issue%202/Version-3/F1202033841.pdf
-### references through pics
+### references of pictures
 1.https://www.bastiansolutions.com/solutions/technology/industrial-robotics/industrial-robotic-solutions/pick-and-place
 2.https://en.wikipedia.org/wiki/Vacuum
 3.http://ardupilot.org/copter/docs/common-gripper-servo.html
@@ -282,4 +282,4 @@ http://home.deib.polimi.it/restelli/MyWebSite/pdf/sensor-actuators.pdf
 13.http://www.pvc.org/en/p/what-is-pvc
 14.https://www.edgefx.in/how-to-make-robotic-arm-along-working/
 15.https://en.wikipedia.org/wiki/Conveyor_belt
-16.
+16.https://www.globalspec.com/SpecSearch/SearchForm/material_handling_packaging_equipment/material_handling_equipment/conveyor_belts

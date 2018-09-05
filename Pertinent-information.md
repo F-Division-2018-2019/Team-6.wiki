@@ -124,6 +124,11 @@ a servo motor is a closed loop servomechanism that uses position feedback to con
 
 ![](https://www.hiwin.com/images/100w_r_large.jpg)
 
+### spur gear:-
+spur gears are used to transmit motion between two parallel shaft. because of their shapes they are called as cylindrical gears.
+
+http://www.amtechinternational.com/wp-content/uploads/2014/02/spur-gears-manufacturer.jpg
+
 ##  existing solutions
 ### 1. pick and place robotic arm
 

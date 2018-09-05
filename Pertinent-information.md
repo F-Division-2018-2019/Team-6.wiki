@@ -37,13 +37,22 @@ types of grippers:-
 4.	Servo-electric grippers
 5.	Magnetic grippers
 
- Vacuum grippers:- The vacuum grippers has been the standard in manufacturing because of its high level of flexibility. This type of robot grippers uses a rubber or polyurethane section cup to pick up items.
-Hydraulic grippers:- The hydraulic gripper provides the most strength and is often used for applications that require significant amounts of force. These robotic grippers generate their strength from pumps that that can provide up to 2000psi.[2]
+###  Hydraulic grippers:-
+ The hydraulic gripper provides the most strength and is often used for applications that require significant amounts of force. These robotic grippers generate their strength from pumps that that can provide up to 2000psi.[2]
+
+### Vacuum grippers:-
+ The vacuum grippers has been the standard in manufacturing because of its high level of flexibility. This type of robot grippers uses a rubber or polyurethane section cup to pick up items.
+
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Suction-lifter-one-cup.jpg/1200px-Suction-lifter-one-cup.jpg)
 
- Pneumatic grippers:- The pneumatic grippers is popular due to its compact size and light weight. It can easily be incorporated into tight spaces, which can be helpful in the manufacturing industry.
-Servo-electric grippers:- The servo electric gripper appears more and more in industrial settings, due to fact that it is easy to control. Electronic motors control the movement of the gripper jaws.[2]
+###  Pneumatic grippers:-
+ The pneumatic grippers is popular due to its compact size and light weight. It can easily be incorporated into tight spaces, which can be helpful in the manufacturing industry.
+
+### Servo-electric grippers:- 
+The servo electric gripper appears more and more in industrial settings, due to fact that it is easy to control. Electronic motors control the movement of the gripper jaws.[2]
+
 ![](https://cdn.thingiverse.com/renders/ad/62/cc/91/e3/IMG_0367_preview_featured.JPG)
+
 
  Magnetic grippers:- *electromagnet *Permanent magnets 
 

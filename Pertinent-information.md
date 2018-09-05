@@ -250,6 +250,13 @@ The belt conveyors basically consists of the following components;
 
 youtube videos, journals, patents, books, local shops and online sites.
 
+## diy projects
+
+1.https://www.instructables.com/id/Pick-and-Place-Robotic-Arm/
+2.https://www.youtube.com/watch?v=lu735ECpGXc
+3.https://www.youtube.com/watch?v=5DF0G3qc4DY
+4.https://www.youtube.com/watch?v=KyQNon1qLBM
+
        
 ## reference
 1. https://www.robots.com/applications/pick-and-place

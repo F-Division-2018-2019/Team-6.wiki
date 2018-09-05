@@ -4,7 +4,7 @@
 
 ![](http://i.stack.imgur.com/RqzaB.jpg)
 
-                                    fig 1.pick and place robot [1]
+                                    fig 1.pick and place robot [5]
 
 ## **parts of pick and place robot**  
                             
@@ -46,14 +46,14 @@ types of grippers:-
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Suction-lifter-one-cup.jpg/1200px-Suction-lifter-one-cup.jpg)
 
-                                        fig 2.vaccum grippers[2]
+                                        fig 2.vaccum grippers[6]
 
 ### Servo-electric grippers:- 
 The servo electric gripper appears more and more in industrial settings, due to fact that it is easy to control. Electronic motors control the movement of the gripper jaws.[2]
 
 ![](https://cdn.thingiverse.com/renders/ad/62/cc/91/e3/IMG_0367_preview_featured.JPG)
 
-                                       fig 3.servo electric grippers[3]
+                                       fig 3.servo electric grippers[7]
 
  ### Magnetic grippers:- 
 *electromagnet *Permanent magnets 
@@ -97,7 +97,7 @@ Sensors in proximity perception
 
 ![](https://www.wayneandlayne.com/files/bricktronics/parts/ultrasonic.png)
 
-                                   fig 4.sensors [4]
+                                   fig 4.sensors [8]
 
 ##  materials required
 
@@ -106,69 +106,69 @@ It is an electronic device that use to sense the things around it. It can sensor
 
 ![](http://i.ebayimg.com/00/s/ODAwWDgwMA==/z/qjYAAOxyNo9Swu3S/$_3.JPG?set_id=880000500F)
 
-                                          fig 5.ir sensor[5]
+                                          fig 5.ir sensor[9]
 
 ### battery:-
 it is used for power supply
 
 ![](http://blog.alldiagtool.com/wp-content/uploads/2017/01/Battery.jpg)
 
-                                            fig 6.battery [6]
+                                            fig 6.battery [10]
 
 ### bread board:-
 it is generally used for prototyping of electronics.
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/400_points_breadboard.jpg/1200px-400_points_breadboard.jpg)
 
-                                          fig 7.bread board [7]
+                                          fig 7.bread board [11]
 
 ### ball bearings:-
 it is used to reduce rotational friction. it is a type of rolling element bearing that use balls to maintain the separation between the bearing races.
 
 ![](http://image.made-in-china.com/2f0j00KBqTPnHywSks/Ball-Bearings-6204ZZ-.jpg)
 
-                                         fig 8.ball bearings [8]
+                                         fig 8.ball bearings [12]
 
 ### motor shield:-
 it is a driver modulus for motors that allows you to use Arduino to control the working speed and direction of motor.
 
 ![](https://statics3.seeedstudio.com/images/product/4A%20motor%20shield.jpg)
 
-                                         fig 9.motor shield [9]
+                                         fig 9.motor shield [13]
 
 ### servo motor:-
 a servo motor is a closed loop servomechanism that uses position feedback to control its motion and final position. It accepts either analogue or digital input and depending on position commanded for the output shaft.so in place of stepper motor we can use servo motor for mechanical purpose of robot.
 
 ![](https://www.hiwin.com/images/100w_r_large.jpg)
 
-                                         fig 10.servo motor [10]
+                                         fig 10.servo motor [14]
 
 ### spur gear:-
 spur gears are used to transmit motion between two parallel shaft. because of their shapes they are called as cylindrical gears.
 
 ![](http://www.amtechinternational.com/wp-content/uploads/2014/02/spur-gears-manufacturer.jpg)
 
-                                          fig 11.spur gear [11]
+                                          fig 11.spur gear [15]
 
 ### shaft:-
 a shaft is a rotating machine, usually circular in cross section, which is used to transmit power from one part to another.
 
 ![](http://image.made-in-china.com/2f0j00IKpQLcUsqEqr/Power-Steering-Pump-Shaft.jpg)
 
-                                           fig 12.shaft [12]
+                                           fig 12.shaft [16]
 
 ### pvc sheet
 
 ![](https://www.tapplastics.com/uploads/products/foamed_pvc_white-xl.jpg)
 
-                                         fig 13.pvc sheet [13]
+                                         fig 13.pvc sheet [17]
 
 ##  existing solutions
 ### 1. pick and place robotic arm
 
 ![](https://2.bp.blogspot.com/-3AedqXgSDiI/UK2Bf26TIrI/AAAAAAAAAZk/ks-hVOsWIqc/s1600/robot%2Barm%2B3.jpg)
 
-                                          fig 14.robot [14]
+                                          fig 14.robot [18]
 
 
 ## direct solutions
@@ -201,7 +201,7 @@ A tension adjustment mechanism for easy adjustment of belt tension  for the work
 
 ![](https://upload.wikimedia.org/wikipedia/commons/b/bd/Roller-Bed-Conveyors.jpg)
 
-                                     fig 15.conveyor belt [15]
+                                     fig 15.conveyor belt [19]
 
 (1)Overview of Work Transfer conveyor Belt Holding Mechanism
 The tension of the flat belt is generated by the tensile force from the two barrel-like flat belt pulleys held by bearing holder sets pulled toward both ends (see photo 1).the design of the mechanism in which tension is placed on the flat belt (conveyor) when the two flat belt pulleys are in parallel is a feature of the conveyor belt tension adjustment mechanisms. 
@@ -214,7 +214,7 @@ This mechanism is composed of misium`s FA standard parts (bracket for adjusting 
 
  ![](http://www.misumi-techcentral.com/tt/en/lca/images/089_02.gif)
 
-                                    fig 16.conveyor belt [16]
+                                    fig 16.conveyor belt [20]
 
 (3)  design of roller plate 
 Easy adjustment and maintenance of the assembly are thanks to this construction along with adoption of standard parts for cost reduction 
@@ -261,25 +261,45 @@ youtube videos, journals, patents, books, local shops and online sites.
 
 4.https:/http://www.coalhandlingplants.com/conveyor-belt//www.engineersgarage.com/articles/sensors
 http://home.deib.polimi.it/restelli/MyWebSite/pdf/sensor-actuators.pdf
+
+5.https://www.bastiansolutions.com/solutions/technology/industrial-robotics/industrial-robotic-solutions/pick-and-place
+
+6.https://en.wikipedia.org/wiki/Vacuum
+
+7.http://ardupilot.org/copter/docs/common-gripper-servo.html
+
+8.https://en.wikipedia.org/wiki/Sensor
+
+9.https://www.elprocus.com/infrared-ir-sensor-circuit-and-working/
+
+10.https://en.wikipedia.org/wiki/Electric_battery
+
+11.https://en.wikipedia.org/wiki/Breadboard
+
+12.https://en.wikipedia.org/wiki/Ball_bearing
+
+13.https://robokits.co.in/arduino/shield/l293d-based-arduino-motor-shield
+
+14.https://en.wikipedia.org/wiki/Servomotor
+
+15.https://science.howstuffworks.com/transport/engines-equipment/gear2.htm
+
+16.https://en.wikipedia.org/wiki/Shaft
+
+17.http://www.pvc.org/en/p/what-is-pvc
+
+18.https://www.edgefx.in/how-to-make-robotic-arm-along-working/
+
+19.https://en.wikipedia.org/wiki/Conveyor_belt
+
+20.https://www.globalspec.com/SpecSearch/SearchForm/material_handling_packaging_equipment/material_handling_equipment/conveyor_belts
+
 ### other links
+
 1.https://www.youtube.com/watch?v=lu735ECpGXc
+
 2.https://en.wikipedia.org/wiki/Industrial_robot
+
 3.https://www.robots.com/applications/pick-and-place
+
 4.http://www.iosrjournals.org/iosr-jeee/Papers/Vol12%20Issue%202/Version-3/F1202033841.pdf
-### references of pictures
-1.https://www.bastiansolutions.com/solutions/technology/industrial-robotics/industrial-robotic-solutions/pick-and-place
-2.https://en.wikipedia.org/wiki/Vacuum
-3.http://ardupilot.org/copter/docs/common-gripper-servo.html
-4.https://en.wikipedia.org/wiki/Sensor
-5.https://www.elprocus.com/infrared-ir-sensor-circuit-and-working/
-6.https://en.wikipedia.org/wiki/Electric_battery
-7.https://en.wikipedia.org/wiki/Breadboard
-8.https://en.wikipedia.org/wiki/Ball_bearing
-9.https://robokits.co.in/arduino/shield/l293d-based-arduino-motor-shield
-10.https://en.wikipedia.org/wiki/Servomotor
-11.https://science.howstuffworks.com/transport/engines-equipment/gear2.htm
-12.https://en.wikipedia.org/wiki/Shaft
-13.http://www.pvc.org/en/p/what-is-pvc
-14.https://www.edgefx.in/how-to-make-robotic-arm-along-working/
-15.https://en.wikipedia.org/wiki/Conveyor_belt
-16.https://www.globalspec.com/SpecSearch/SearchForm/material_handling_packaging_equipment/material_handling_equipment/conveyor_belts

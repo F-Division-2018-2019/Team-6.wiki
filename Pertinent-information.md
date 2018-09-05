@@ -266,5 +266,7 @@ http://home.deib.polimi.it/restelli/MyWebSite/pdf/sensor-actuators.pdf
 2.https://en.wikipedia.org/wiki/Industrial_robot
 3.https://www.robots.com/applications/pick-and-place
 4.http://www.iosrjournals.org/iosr-jeee/Papers/Vol12%20Issue%202/Version-3/F1202033841.pdf
-
+### references through pics
+1.https://www.bastiansolutions.com/solutions/technology/industrial-robotics/industrial-robotic-solutions/pick-and-place
+2.https://en.wikipedia.org/wiki/Vacuum
 

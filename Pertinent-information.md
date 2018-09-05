@@ -134,6 +134,10 @@ a shaft is a rotating machine, usually circular in cross section, which is used 
 
 ![](http://image.made-in-china.com/2f0j00IKpQLcUsqEqr/Power-Steering-Pump-Shaft.jpg)
 
+### pvc sheet
+
+![](https://www.tapplastics.com/uploads/products/foamed_pvc_white-xl.jpg)
+
 ##  existing solutions
 ### 1. pick and place robotic arm
 

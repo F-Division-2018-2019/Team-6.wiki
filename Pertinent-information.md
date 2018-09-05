@@ -269,4 +269,17 @@ http://home.deib.polimi.it/restelli/MyWebSite/pdf/sensor-actuators.pdf
 ### references through pics
 1.https://www.bastiansolutions.com/solutions/technology/industrial-robotics/industrial-robotic-solutions/pick-and-place
 2.https://en.wikipedia.org/wiki/Vacuum
-
+3.http://ardupilot.org/copter/docs/common-gripper-servo.html
+4.https://en.wikipedia.org/wiki/Sensor
+5.https://www.elprocus.com/infrared-ir-sensor-circuit-and-working/
+6.https://en.wikipedia.org/wiki/Electric_battery
+7.https://en.wikipedia.org/wiki/Breadboard
+8.https://en.wikipedia.org/wiki/Ball_bearing
+9.https://robokits.co.in/arduino/shield/l293d-based-arduino-motor-shield
+10.https://en.wikipedia.org/wiki/Servomotor
+11.https://science.howstuffworks.com/transport/engines-equipment/gear2.htm
+12.https://en.wikipedia.org/wiki/Shaft
+13.http://www.pvc.org/en/p/what-is-pvc
+14.https://www.edgefx.in/how-to-make-robotic-arm-along-working/
+15.https://en.wikipedia.org/wiki/Conveyor_belt
+16.

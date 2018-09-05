@@ -164,7 +164,6 @@ a shaft is a rotating machine, usually circular in cross section, which is used 
 |8|DC Motor|electric energy is converted to mechanical energy|https://www.ijert.org/phocadownload/V2l12/IJERTV2ls120131.pdf|
 |9|conveyor belt|A drive mechanism for a belt conveyor system having a driven pulley and a belt trained thereon, the mechanism including a speed reducer disposed in the pulley and having coaxial input and output shafts, the output shaft being a reaction shaft for the rotatable housing of the speed reducer.|https://patents.google.com/patent/US4047452|
 # conveyor belt
-![](https://image.slidesharecdn.com/ctae2-140409094318-phpapp02/95/conveyor-belt-3-638.jpg?cb=1397036709)
                              
 Category: Derive mechanism design
 A tension adjustment mechanism for easy adjustment of belt tension  for the work transfer conveyor and its design method are presented here. since rotation torque is  transmitted using friction in a mechanism with a flat belt ,the conveyor belt tension ,the contact angle between the pulley and the belt, and the friction co efficient are  important design  parameters .In particular, the belt tension is a factor directly affecting the force of friction ,and an inappropriately adjusted belt frequently causes problem ,such a modeling .therefore ,the conveyor belt tension adjustment mechanism is a very important system.[5]

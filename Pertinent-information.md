@@ -32,10 +32,9 @@ grippers are the parts fitted to the robot which are helpful for holding the obj
 
 types of grippers:-
 1.	Vacuum grippers 
-2.	Pneumatic grippers
-3.	Hydraulic grippers 
-4.	Servo-electric grippers
-5.	Magnetic grippers
+2.	Hydraulic grippers 
+3.	Servo-electric grippers
+4.	Magnetic grippers
 
 ###  Hydraulic grippers:-
  The hydraulic gripper provides the most strength and is often used for applications that require significant amounts of force. These robotic grippers generate their strength from pumps that that can provide up to 2000psi.[2]
@@ -44,9 +43,6 @@ types of grippers:-
  The vacuum grippers has been the standard in manufacturing because of its high level of flexibility. This type of robot grippers uses a rubber or polyurethane section cup to pick up items.
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Suction-lifter-one-cup.jpg/1200px-Suction-lifter-one-cup.jpg)
-
-###  Pneumatic grippers:-
- The pneumatic grippers is popular due to its compact size and light weight. It can easily be incorporated into tight spaces, which can be helpful in the manufacturing industry.
 
 ### Servo-electric grippers:- 
 The servo electric gripper appears more and more in industrial settings, due to fact that it is easy to control. Electronic motors control the movement of the gripper jaws.[2]

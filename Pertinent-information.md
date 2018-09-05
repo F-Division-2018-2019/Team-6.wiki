@@ -27,7 +27,7 @@ The robot workspace is a collection of points that the end effector can reach. T
 
 For rotation of robot we can use a stepper motor or a simple pneumatic can be used. stepper motor needs a electronic circuits for control and an additional bearing support for 360 degree rotation. we prefer stepper motor only.[3]
 
-### grippers 
+##  grippers 
 grippers are the parts fitted to the robot which are helpful for holding the objects.
 
 types of grippers:-
@@ -54,14 +54,17 @@ The servo electric gripper appears more and more in industrial settings, due to 
 ![](https://cdn.thingiverse.com/renders/ad/62/cc/91/e3/IMG_0367_preview_featured.JPG)
 
 
- Magnetic grippers:- *electromagnet *Permanent magnets 
+ ### Magnetic grippers:- 
+*electromagnet *Permanent magnets 
 
- Electromagnets:- Electromagnets grippers include a controller unit and a dc power for handling the materials. This type of grippers is easy to control, and very effective in releasing the part at the end of the operation than the permanent magnets.[2]
+ ### Electromagnets:- 
+Electromagnets grippers include a controller unit and a dc power for handling the materials. This type of grippers is easy to control, and very effective in releasing the part at the end of the operation than the permanent magnets.[2]
 
 
- Permanent magnets:- Permanent magnets do not require any sort of external power as like the electromagnets for handling the materials. After this grippers grasps a work part, an additional device called astripper push- off pin will be require to separate the work part from the magnet.[2]
+###  Permanent magnets:- 
+Permanent magnets do not require any sort of external power as like the electromagnets for handling the materials. After this grippers grasps a work part, an additional device called astripper push- off pin will be require to separate the work part from the magnet.[2]
  
-### design
+##  design
 In constructing the arm, we made use of five servo motors since our structure allows movement in all three dimensions. There is a servo motor at the base, which allows for angular movement of the whole structure; other two at the shoulder and elbow to allow the upward and downward movement of the arm; one for the movement wrist while the last servo motor at the end effector allows for the gripping of object.
 The serial arm is a four degree of freedom system. Three DOF control the position of arm in the cartesian pace, one for wrist orientation and one additional servo for actuating gripper.[2]
 
@@ -81,7 +84,7 @@ sensor may be classified according to what they measure
 5.vision
 6.position
 
-### Proximity perception
+##  Proximity perception
 Proximity sensors measure the presence of objects within a specified distance range
 they are used to grasp objects and avoid obstacles 
 Sensors in proximity perception

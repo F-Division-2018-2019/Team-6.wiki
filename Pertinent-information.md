@@ -85,7 +85,7 @@ sensor may be classified according to what they measure
 5.vision
 6.position
 
-##  Proximity perception
+###  Proximity perception
 Proximity sensors measure the presence of objects within a specified distance range
 they are used to grasp objects and avoid obstacles 
 Sensors in proximity perception
@@ -94,10 +94,25 @@ Sensors in proximity perception
 3.hall effect(perceive only ferromagnetic materials,may be small ,robust, and cheap)
 4.capacitive(perceive any object,binary output,high accuracy only when calibrated for a particular object)
 5.optical(infrared light)[4]
+![](http://i.ebayimg.com/00/s/ODAwWDgwMA==/z/qjYAAOxyNo9Swu3S/$_3.JPG?set_id=880000500F)
 
-![](https://www.wayneandlayne.com/files/bricktronics/parts/ultrasonic.png)
+                                          fig 5.ir sensor[9]
 
-                                   fig 4.sensors [8]
+##  microcontrollers
+A microcontroller is a small computer (SoC) on a single integrated circuit containing a processor core, memory, and programmable input/output peripherals. Program memory in the form of Ferroelectric RAM, NOR flash or OTP ROM is also often included on chip, as well as a typically small amount of RAM.[10]
+###  types of microcontrollers
+Common MCUs include the Intel MCS-51, often referred to as an 8051 microcontroller, which was first developed in 1985; the AVR microcontroller developed by Atmel in 1996; the programmable interface controller (PIC) from Microchip Technology; and various licensed ARM microcontrollers.
+1. AVR microcontroller
+AVR is a family of microcontrollers developed by Atmel beginning in 1996 (later Microchip Technology acquired Atmel in 2016). These are modified Harvard architecture 8-bit RISC single-chip microcontrollers. AVR was one of the first microcontroller families to use on-chip flash memory for program storage, as opposed to one-time programmable ROM, EPROM, or EEPROM used by other microcontrollers at the time. 
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Atmel_89c2051_gfdl.jpg/1200px-Atmel_89c2051_gfdl.jpg)
+
+                                        fig.atmel microcontroller[11]
+2.arduino 
+Arduino is an open source computer hardware and software company, project, and user community that designs and manufactures single-board microcontrollers and microcontroller kits for building digital devices and interactive objects that can sense and control objects in the physical and digital world.
+
+Arduino software
+The Arduino Integrated Development Environment - or Arduino Software (IDE) - contains a text editor for writing code, a message area, a text console, a toolbar with buttons for common functions and a series of menus. It connects to the Arduino and Genuino hardware to upload programs and communicate with them. 
+![](https://www.arduino.cc/en/uploads/Main/ArduinoUno_R3_Front.jpg)[12]
 
 ##  materials required
 
@@ -282,27 +297,33 @@ http://home.deib.polimi.it/restelli/MyWebSite/pdf/sensor-actuators.pdf
 
 9.https://www.elprocus.com/infrared-ir-sensor-circuit-and-working/
 
-10.https://en.wikipedia.org/wiki/Electric_battery
+10.https://en.wikipedia.org/wiki/Microcontroller
 
-11.https://en.wikipedia.org/wiki/Breadboard
+11.https://en.wikipedia.org/wiki/AVR_microcontrollers
 
-12.https://en.wikipedia.org/wiki/Ball_bearing
+12.https://www.arduino.cc/en/Guide/Environment
 
-13.https://robokits.co.in/arduino/shield/l293d-based-arduino-motor-shield
+13.https://en.wikipedia.org/wiki/Electric_battery
 
-14.https://en.wikipedia.org/wiki/Servomotor
+14.https://en.wikipedia.org/wiki/Breadboard
 
-15.https://science.howstuffworks.com/transport/engines-equipment/gear2.htm
+15.https://en.wikipedia.org/wiki/Ball_bearing
 
-16.https://en.wikipedia.org/wiki/Shaft
+16.https://robokits.co.in/arduino/shield/l293d-based-arduino-motor-shield
 
-17.http://www.pvc.org/en/p/what-is-pvc
+17.https://en.wikipedia.org/wiki/Servomotor
 
-18.https://www.edgefx.in/how-to-make-robotic-arm-along-working/
+18.https://science.howstuffworks.com/transport/engines-equipment/gear2.htm
 
-19.https://en.wikipedia.org/wiki/Conveyor_belt
+19.https://en.wikipedia.org/wiki/Shaft
 
-20.https://www.globalspec.com/SpecSearch/SearchForm/material_handling_packaging_equipment/material_handling_equipment/conveyor_belts
+20.http://www.pvc.org/en/p/what-is-pvc
+
+21.https://www.edgefx.in/how-to-make-robotic-arm-along-working/
+
+22.https://en.wikipedia.org/wiki/Conveyor_belt
+
+23.https://www.globalspec.com/SpecSearch/SearchForm/material_handling_packaging_equipment/material_handling_equipment/conveyor_belts
 
 ### other links
 

@@ -189,6 +189,12 @@ a shaft is a rotating machine, usually circular in cross section, which is used 
 
 ![](https://www.tu-eshop.com/image/cache/data/k/pick%201-500x500.jpg)
 
+                                       fig 15.octamotion robot[24]
+
+
+
+
+
 ## direct solutions
 
 1.pick and throw robot
@@ -199,14 +205,27 @@ a shaft is a rotating machine, usually circular in cross section, which is used 
 
 ## DIY videos
 1. https://www.youtube.com/watch?v=5DF0G3qc4DY&pbjreload=10
+
 2. https://www.youtube.com/watch?v=D_x6r8lFoCE
+
 3. https://www.youtube.com/watch?v=A7oBrYpgfFw
+
 4. https://www.youtube.com/watch?v=GQxF7YhjjIw
-5. Robotic arm DIY
-https://www.youtube.com/watch?v=lu735ECpGXc
-https://www.youtube.com/watch?v=KyQNon1qLBM
-https://www.youtube.com/watch?v=MPqUGUGXCVo
-https://www.youtube.com/watch?v=LP9sav1rGQo
+
+5.https://www.youtube.com/watch?v=lu735ECpGXc
+
+6.https://www.youtube.com/watch?v=KyQNon1qLBM
+
+7.https://www.youtube.com/watch?v=MPqUGUGXCVo
+
+8.https://www.youtube.com/watch?v=LP9sav1rGQo
+
+9.https://www.instructables.com/id/Pick-and-Place-Robotic-Arm/
+
+10.https://www.youtube.com/watch?v=lu735ECpGXc
+
+11.https://www.youtube.com/watch?v=KyQNon1qLBM
+
 
 ### imformation collected from various sources
 
@@ -279,7 +298,7 @@ The belt conveyors basically consists of the following components;
 
 youtube videos, journals, patents, books, local shops and online sites.
 
-## diy projects
+
 
 1.https://www.instructables.com/id/Pick-and-Place-Robotic-Arm/
 
@@ -338,6 +357,8 @@ http://home.deib.polimi.it/restelli/MyWebSite/pdf/sensor-actuators.pdf
 22.https://en.wikipedia.org/wiki/Conveyor_belt
 
 23.https://www.globalspec.com/SpecSearch/SearchForm/material_handling_packaging_equipment/material_handling_equipment/conveyor_belts
+
+24.http://www.jlsautomation.com/automated-food-packaging/talon-packaging-systems.php
 
 ### other links
 

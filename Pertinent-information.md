@@ -185,16 +185,17 @@ a shaft is a rotating machine, usually circular in cross section, which is used 
 
                                           fig 14.robot [18]
 
+2.octamotion pick and place robot
+
+![](https://www.tu-eshop.com/image/cache/data/k/pick%201-500x500.jpg)
 
 ## direct solutions
 
 1.pick and throw robot
 
-2.octamotion pick and place robot
+2.arduino pick and place robot
 
-3.arduino pick and place robot
-
-4.vaccum pick and place robot
+3.vaccum pick and place robot
 
 ## DIY videos
 1. https://www.youtube.com/watch?v=5DF0G3qc4DY&pbjreload=10

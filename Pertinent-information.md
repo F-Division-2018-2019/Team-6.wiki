@@ -199,6 +199,8 @@ a shaft is a rotating machine, usually circular in cross section, which is used 
 
 1.pick and throw robot
 
+![](https://i.ytimg.com/vi/hM3UeUVdzlM/hqdefault.jpg)
+
 2.arduino pick and place robot
 
 3.vaccum pick and place robot

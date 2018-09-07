@@ -106,13 +106,13 @@ Common MCUs include the Intel MCS-51, often referred to as an 8051 microcontroll
 AVR is a family of microcontrollers developed by Atmel beginning in 1996 (later Microchip Technology acquired Atmel in 2016). These are modified Harvard architecture 8-bit RISC single-chip microcontrollers. AVR was one of the first microcontroller families to use on-chip flash memory for program storage, as opposed to one-time programmable ROM, EPROM, or EEPROM used by other microcontrollers at the time. 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Atmel_89c2051_gfdl.jpg/1200px-Atmel_89c2051_gfdl.jpg)
 
-                                        fig.atmel microcontroller[11]
+                                        fig.atmel microcontroller[25]
 2.arduino 
 Arduino is an open source computer hardware and software company, project, and user community that designs and manufactures single-board microcontrollers and microcontroller kits for building digital devices and interactive objects that can sense and control objects in the physical and digital world.
 
 Arduino software
 The Arduino Integrated Development Environment - or Arduino Software (IDE) - contains a text editor for writing code, a message area, a text console, a toolbar with buttons for common functions and a series of menus. It connects to the Arduino and Genuino hardware to upload programs and communicate with them. 
-![](https://www.arduino.cc/en/uploads/Main/ArduinoUno_R3_Front.jpg)[12]
+![](https://www.arduino.cc/en/uploads/Main/ArduinoUno_R3_Front.jpg)[26]
 
 ##  materials required
 
@@ -359,6 +359,8 @@ http://home.deib.polimi.it/restelli/MyWebSite/pdf/sensor-actuators.pdf
 23.https://www.globalspec.com/SpecSearch/SearchForm/material_handling_packaging_equipment/material_handling_equipment/conveyor_belts
 
 24.http://www.jlsautomation.com/automated-food-packaging/talon-packaging-systems.php
+
+25.https://en.wikipedia.org/wiki/Arduino
 
 ### other links
 

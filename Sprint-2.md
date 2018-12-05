@@ -22,6 +22,10 @@
 |8.|jumper cabel|-|-|
 |9.|usb cabel|-|-|
 
+# bulding phase
+
+![](https://user-images.githubusercontent.com/42735175/49538181-d4278780-f8f0-11e8-8e16-0d4f6d428737.png)
+
 
 
 

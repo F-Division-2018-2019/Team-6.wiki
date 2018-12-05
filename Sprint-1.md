@@ -4,3 +4,9 @@
 ![](https://user-images.githubusercontent.com/42735175/49528466-ff52ac80-f8d9-11e8-8473-00e48a1d47c7.png)
 
 
+# Flow Chart:
+
+![](https://user-images.githubusercontent.com/42735175/49533334-adfbea80-f8e4-11e8-921c-0364ce1c9df3.png)
+
+
+

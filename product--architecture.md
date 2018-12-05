@@ -7,7 +7,7 @@ IDENTIFYING THE SUB SYSTEMS
 3.	Power supply and conveyor unit.
                
 INTERACTION BETWEEN THE SYSTEMS
-1. PICKING AND PLACING UNIT
+![](https://user-images.githubusercontent.com/42735484/49522338-76357880-f8cd-11e8-8ff2-5fc3e79388a5.png)
 
 •	Picking and placing unit needs material for sensing.
 

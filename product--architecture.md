@@ -9,11 +9,16 @@ IDENTIFYING THE SUB SYSTEMS
 INTERACTION BETWEEN THE SYSTEMS
 1. PICKING AND PLACING UNIT
 ![](https://user-images.githubusercontent.com/42735484/49519430-f3a9ba80-f8c6-11e8-9e97-d2feb9ebea78.png)
-•	Picking and placing unit needs material for color sensing.
+•	Picking and placing unit needs material for sensing.
+
 •	Picking and placing unit needs material which is provided from the conveyor.
-•	The robot to pick and place the color sensing boxes must have data/programming in it.
+
+•	The robot to pick and place the sensing boxes must have data/programming in it.
+
 •	The robot must have the energy from power supply unit to work.
+
 •	The pick and placing unit must have some degree of freedom to work.
+
 •	The conveyor unit must have the degree of freedom to work.
 2. COLOR SENSING UNIT
 UNIT	INTERACTION	PICKING AND PLACING UNIT	POWER SUPPLY AND CONVEYOR UNIT

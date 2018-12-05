@@ -7,6 +7,15 @@
 # Flow Chart:
 
 ![](https://user-images.githubusercontent.com/42735175/49533334-adfbea80-f8e4-11e8-921c-0364ce1c9df3.png)
+ 
 
+# bill of materials:
 
-
+|Sl.no|Part Name|Material It Is Made Of|Description|
+|--|--|--|--|
+|1.|Dc motor|-|30 rpm|
+|2.|base|acrylic sheet|4mm thick*2|
+|3.|nut and bolt|stainless steel|m3*75mm|
+|4.|battery|-|12v|
+|5.|micro controller|aurdino uno|-|
+|6.|micro controller|rellay|4 channel relay|

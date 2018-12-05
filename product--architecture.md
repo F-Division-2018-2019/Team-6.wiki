@@ -26,10 +26,15 @@ INTERACTION BETWEEN THE SYSTEMS
 ![](https://user-images.githubusercontent.com/42735484/49521535-a7ad4480-f8cb-11e8-9d7f-69577e341b7f.png)
 
 •	Color sensing unit needs material for pick and placing.
+
 •	Color sensing unit needs material which is provided from the conveyor.
+
 •	Color sensing needs data/programming for pick and placing.
+
 •	The robot must have the energy from power supply unit to work.
+
 •	The robot must have a spatial geometric dimension to work.
+
 •	The robot must have a certain degree of freedom to work.
 3. POWER SUPPLY AND CONVEYOR UNIT
 UNIT	INTERACTION	COLOR SENSING UNIT	PICK AND PLACING UNIT

@@ -37,6 +37,7 @@ INTERACTION BETWEEN THE SYSTEMS
 
 •	The robot must have a certain degree of freedom to work.
 
+![](https://user-images.githubusercontent.com/42735484/49522709-45a20e80-f8ce-11e8-925f-b376de50f957.png)
 ![](https://user-images.githubusercontent.com/42735484/49522516-d9270f80-f8cd-11e8-84de-d9813a48b915.png)
 
 

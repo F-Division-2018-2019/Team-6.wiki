@@ -1,2 +1,2 @@
-# Bill Of Materials:
+# Electronic Circuit Diagram:
 

@@ -38,12 +38,7 @@ INTERACTION BETWEEN THE SYSTEMS
 •	The robot must have a certain degree of freedom to work.
 ![](https://user-images.githubusercontent.com/42735484/49522079-cd871900-f8cc-11e8-9282-58f874b44b86.png)
 
-3. POWER SUPPLY AND CONVEYOR UNIT
-UNIT	INTERACTION	COLOR SENSING UNIT	PICK AND PLACING UNIT
-Power supply and conveyor unit	Material	Yes	Yes
-Power supply and conveyor unit	Data	No	No
-Power supply and conveyor unit	Energy	Yes	Yes
-Power supply and conveyor unit	Spatial	Yes	Yes
+
 •	Energy must be given to robot to pick and place.
 •	Energy must be given to robot to color sense.
 •	The conveyor unit must have material to pick and place and color sense.

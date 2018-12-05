@@ -23,6 +23,7 @@ INTERACTION BETWEEN THE SYSTEMS
 
 
 ![](https://user-images.githubusercontent.com/42735484/49521109-adeef100-f8ca-11e8-9043-2813d13e820e.png)
+![](https://user-images.githubusercontent.com/42735484/49521535-a7ad4480-f8cb-11e8-9d7f-69577e341b7f.png)
 
 •	Color sensing unit needs material for pick and placing.
 •	Color sensing unit needs material which is provided from the conveyor.

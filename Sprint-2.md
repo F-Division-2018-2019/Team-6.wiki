@@ -18,7 +18,7 @@
 |4.|microcontroller|aurdino uno|2560 R3|
 |5.|microcontroller|rellay|2 channel rellay|
 |6.|breadboard|-|-|
-|7.|bluetooth module|-|-|
+|7.|bluetooth module|-|hc05|
 |8.|jumper cabel|-|-|
 |9.|usb cabel|-|-|
 

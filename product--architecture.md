@@ -36,6 +36,7 @@ INTERACTION BETWEEN THE SYSTEMS
 •	The robot must have a spatial geometric dimension to work.
 
 •	The robot must have a certain degree of freedom to work.
+
 3. POWER SUPPLY AND CONVEYOR UNIT
 UNIT	INTERACTION	COLOR SENSING UNIT	PICK AND PLACING UNIT
 Power supply and conveyor unit	Material	Yes	Yes

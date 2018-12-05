@@ -1,5 +1,5 @@
 CLUSTERING OF GLASS BOX
- 
+
 IDENTIFYING THE SUB SYSTEMS
 1.	Picking and placing unit.
 2.	 sensing unit.

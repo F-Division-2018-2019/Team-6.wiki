@@ -36,6 +36,7 @@ INTERACTION BETWEEN THE SYSTEMS
 •	The robot must have a spatial geometric dimension to work.
 
 •	The robot must have a certain degree of freedom to work.
+
 ![](https://user-images.githubusercontent.com/42735484/49522079-cd871900-f8cc-11e8-9282-58f874b44b86.png)
 
 

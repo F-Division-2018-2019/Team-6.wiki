@@ -1,7 +1,8 @@
 # Electronic Circuit Diagram:
 
 
-![](https://user-images.githubusercontent.com/42735175/49529015-29589e80-f8db-11e8-84ec-63f487554975.png)
+![](https://user-images.githubusercontent.com/42735175/49539531-d808d900-f8f3-11e8-8b1f-144807ee38a7.png)
+
 
 
 # Flow Chart:

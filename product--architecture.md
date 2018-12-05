@@ -22,7 +22,6 @@ INTERACTION BETWEEN THE SYSTEMS
 •	The conveyor unit must have the degree of freedom to work.
 
 2. COLOR SENSING UNIT
-![](http://www.misumi-techcentral.com/tt/en/lca/images/089_01.gif)
 •	Color sensing unit needs material for pick and placing.
 •	Color sensing unit needs material which is provided from the conveyor.
 •	Color sensing needs data/programming for pick and placing.

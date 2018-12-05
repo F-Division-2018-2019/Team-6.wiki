@@ -8,7 +8,7 @@ IDENTIFYING THE SUB SYSTEMS
                
 INTERACTION BETWEEN THE SYSTEMS
 1. PICKING AND PLACING UNIT
-![](https://user-images.githubusercontent.com/42735484/49519430-f3a9ba80-f8c6-11e8-9e97-d2feb9ebea78.png)
+
 •	Picking and placing unit needs material for sensing.
 
 •	Picking and placing unit needs material which is provided from the conveyor.

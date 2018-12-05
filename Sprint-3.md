@@ -10,6 +10,8 @@
       
                                                 3d model
 
-![sprint 1 3d](https://user-images.githubusercontent.com/42735484/49527679-7129f680-f8d8-11e8-8c2d-6d1f5eb5af5d.PNG)
+![sprint 1 3d](https://user-images.githubusercontent.com/42735484/49527679-7129f680-f8d8-11e8-8c2d-6d1f5eb5af5d.PNG)                    
+
+  ![](https://user-images.githubusercontent.com/42735484/49538002-6b400f80-f8f0-11e8-9a8b-363eec0a3bed.png)
   ![](https://user-images.githubusercontent.com/42735484/49537817-fec51080-f8ef-11e8-98c8-cf4c2ae2885c.png)
 

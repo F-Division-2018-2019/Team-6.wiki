@@ -18,4 +18,4 @@
 |3.|nut and bolt|stainless steel|m3*75mm|
 |4.|battery|-|12v|
 |5.|micro controller|aurdino uno|-|
-|6.|micro controller|rellay|4 channel relay|
+|6.|micro controller|rellay|4 channel rellay|

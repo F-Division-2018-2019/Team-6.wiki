@@ -1,4 +1,5 @@
 CLUSTERING OF GLASS BOX
+![](https://user-images.githubusercontent.com/42735484/49519090-34ed9a80-f8c6-11e8-88d1-1230002318d8.png)
 
 IDENTIFYING THE SUB SYSTEMS
 1.	Picking and placing unit.

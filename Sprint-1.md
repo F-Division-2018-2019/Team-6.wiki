@@ -19,3 +19,9 @@
 |4.|battery|-|12v|
 |5.|micro controller|aurdino uno|-|
 |6.|micro controller|rellay|4 channel rellay|
+
+# building phase
+
+
+![](https://user-images.githubusercontent.com/42735175/49538501-95de9800-f8f1-11e8-857f-0e2e77235fe4.png)
+

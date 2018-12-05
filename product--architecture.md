@@ -37,7 +37,7 @@ INTERACTION BETWEEN THE SYSTEMS
 
 •	The robot must have a certain degree of freedom to work.
 
-![](https://user-images.githubusercontent.com/42735484/49522079-cd871900-f8cc-11e8-9282-58f874b44b86.png)
+![](https://user-images.githubusercontent.com/42735484/49522516-d9270f80-f8cd-11e8-84de-d9813a48b915.png)
 
 
 •	Energy must be given to robot to pick and place.

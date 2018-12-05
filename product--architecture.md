@@ -20,6 +20,7 @@ INTERACTION BETWEEN THE SYSTEMS
 •	The pick and placing unit must have some degree of freedom to work.
 
 •	The conveyor unit must have the degree of freedom to work.
+
 2. COLOR SENSING UNIT
 UNIT	INTERACTION	PICKING AND PLACING UNIT	POWER SUPPLY AND CONVEYOR UNIT
 Color sensing unit	Material	Yes	Yes

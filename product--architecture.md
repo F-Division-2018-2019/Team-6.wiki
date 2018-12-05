@@ -40,7 +40,10 @@ INTERACTION BETWEEN THE SYSTEMS
 
 
 •	Energy must be given to robot to pick and place.
+
 •	Energy must be given to robot to color sense.
+
 •	The conveyor unit must have material to pick and place and color sense.
+
 •	The conveyor unit must have certain degree of freedom to color sense and pick and place the boxes.
 

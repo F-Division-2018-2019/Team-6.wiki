@@ -6,6 +6,8 @@ IDENTIFYING THE SUB SYSTEMS
 2.	 sensing unit.
 3.	Power supply and conveyor unit.
 
+![](https://user-images.githubusercontent.com/42735484/49522946-c19c5680-f8ce-11e8-928a-799e497b3294.png)
+
 
 •	Picking and placing unit needs material for sensing.
 
@@ -20,7 +22,6 @@ IDENTIFYING THE SUB SYSTEMS
 •	The conveyor unit must have the degree of freedom to work.
 
 
-![](https://user-images.githubusercontent.com/42735484/49521109-adeef100-f8ca-11e8-9043-2813d13e820e.png)
 ![](https://user-images.githubusercontent.com/42735484/49521535-a7ad4480-f8cb-11e8-9d7f-69577e341b7f.png)
 
 •	Color sensing unit needs material for pick and placing.

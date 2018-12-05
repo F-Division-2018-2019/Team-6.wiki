@@ -5,7 +5,7 @@ IDENTIFYING THE SUB SYSTEMS
 1.	Picking and placing unit.
 2.	 sensing unit.
 3.	Power supply and conveyor unit.
-INTERACTION BETWEEN THE SYSTEMS
+               INTERACTION BETWEEN THE SYSTEMS
 1. PICKING AND PLACING UNIT
 ![](https://user-images.githubusercontent.com/42735484/49519430-f3a9ba80-f8c6-11e8-9e97-d2feb9ebea78.png)
 •	Picking and placing unit needs material for color sensing.

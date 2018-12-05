@@ -21,7 +21,7 @@ IDENTIFYING THE SUB SYSTEMS
 
 •	The conveyor unit must have the degree of freedom to work.
 
-
+![](https://user-images.githubusercontent.com/42735484/49523143-28217480-f8cf-11e8-85ce-c92e18d4f195.png)
 ![](https://user-images.githubusercontent.com/42735484/49521535-a7ad4480-f8cb-11e8-9d7f-69577e341b7f.png)
 
 •	Color sensing unit needs material for pick and placing.
